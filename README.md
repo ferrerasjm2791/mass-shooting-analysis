@@ -76,11 +76,18 @@ A small number of incidents account for a disproportionate share of total deaths
 This chart highlights reporting patterns, including the importance of preserving "No Data" as a visible category.
 ![Victims by mental health reporting](images/total_victims_by_mental_health.png)
 
-### Geographic Distribution of Incidents
-The interactive map helps show the geographic spread of incidents across the United States.
+### Mass Shootings in the U.S. – Geographic Distribution
+
+To better understand the geographic distribution of mass shootings, this analysis uses latitude and longitude data from the dataset.  
+Each incident is plotted on a map, where the **circle size represents the total number of victims (fatalities + injured)**.
+
+This view helps reveal geographic patterns and highlights areas associated with the most severe incidents.
+
+The image below is a **static preview** of the map.
+
 ![Mass shootings map preview](images/mass_shootings_map.png)
 
-[Open interactive map](images/mass_shootings_map.html)
+➡️ [View interactive map online](https://ferrerasjm2791.github.io/mass-shooting-analysis/images/mass_shootings_map.html)
 
 ## Interpretation
 This analysis shows that the severity of mass shootings is shaped by both frequency and scale. Some years may not contain many more events than others, but a few very large incidents can sharply increase total casualties.
