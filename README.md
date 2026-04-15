@@ -36,7 +36,7 @@ The following steps were applied:
 - Reviewed missing values and inconsistent entries
 - Standardized the `Race` column by consolidating repeated or fragmented categories
 - Standardized the `Gender` column and simplified ambiguous labels
-- Preserved `"No Data"` as its own category in `Mental Health Issues` to avoid false assumptions
+- Preserved "No Data" as its own category in `Mental Health Issues` to avoid false assumptions
 - Converted dates into datetime format and extracted year values
 - Filled missing geographic coordinates where possible for mapping
 - Exported a cleaned dataset for reproducibility
@@ -56,7 +56,31 @@ The top incidents by fatalities demonstrate that a handful of attacks account fo
 Variables such as race and gender contain missing values, inconsistent labels, and simplified categories. These fields can still support descriptive analysis, but they should not be treated as complete or definitive representations.
 
 ### 5. Reported mental health data is incomplete and should not be overinterpreted
-The dataset includes a large amount of `"No Data"` in the `Mental Health Issues` field. Because of that, this variable should be used to describe reporting patterns, not to make causal claims about why attacks happen.
+The dataset includes a large amount of "No Data" in the `Mental Health Issues` field. Because of that, this variable should be used to describe reporting patterns, not to make causal claims about why attacks happen.
+
+## Key Visualizations
+
+### Total Fatalities per Year
+Trend showing that yearly impact is heavily influenced by extreme outlier events.
+![Fatalities by year](images/total_fatalities_per_year.png)
+
+### Annual Victims of Mass Shootings
+Comparing fatalities and injuries shows that total victims provide a more complete measure of event severity.
+![Annual victims](images/annual_victims_fatalities_injuries.png)
+
+### Top 10 Mass Shootings by Fatalities
+A small number of incidents account for a disproportionate share of total deaths.
+![Top incidents by fatalities](images/top_10_mass_shootings_fatalities.png)
+
+### Total Victims by Mental Health Issues
+This chart highlights reporting patterns, including the importance of preserving "No Data" as a visible category.
+![Victims by mental health reporting](images/total_victims_by_mental_health.png)
+
+### Geographic Distribution of Incidents
+The interactive map helps show the geographic spread of incidents across the United States.
+![Mass shootings map preview](images/mass_shootings_map.png)
+
+[Open interactive map](images/mass_shootings_map.html)
 
 ## Interpretation
 This analysis shows that the severity of mass shootings is shaped by both frequency and scale. Some years may not contain many more events than others, but a few very large incidents can sharply increase total casualties.
@@ -71,7 +95,7 @@ Based on the analysis, the following recommendations improve both the project an
 ### Analytical recommendations
 - Use **total victims** alongside fatalities to better represent event severity
 - Highlight **outliers separately** so extreme events do not distort broader yearly trends
-- Keep `"No Data"` visible in mental health analysis instead of dropping it silently
+- Keep "No Data" visible in mental health analysis instead of dropping it silently
 - Add annotations for historically significant outlier events in final charts
 
 ### Data quality recommendations
@@ -92,31 +116,24 @@ mass-shooting-analysis/
 │   ├── mass_shooting_dataset.csv
 │   └── mass_shooting_clean.csv
 ├── images/
+│   ├── total_fatalities_per_year.png
+│   ├── annual_victims_fatalities_injuries.png
+│   ├── top_10_mass_shootings_fatalities.png
+│   ├── total_victims_by_mental_health.png
+│   ├── mass_shootings_map.png
+│   └── mass_shootings_map.html
 ├── mass_shooting.ipynb
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-
-## Example Visuals
-Store your exported charts in an `images/` folder and reference them here.
-
-### Total Fatalities per Year
-![Fatalities by year](images/total_fatalities_per_year.png)
-
-### Annual Victims of Mass Shootings
-![Annual victims](images/annual_victims_fatalities_injuries.png)
-
-### Top 10 Mass Shootings by Fatalities
-![Top incidents by fatalities](images/top_10_mass_shootings_fatalities.png)
-
-### Total Victims by Mental Health Issues
-![Victims by mental health reporting](images/total_victims_by_mental_health.png)
+```
 
 ## How to Run the Project
-1. Clone this repository
-2. Install the dependencies
-3. Open the notebook in Jupyter
-4. Run the analysis from top to bottom
+
+1. Clone this repository  
+2. Install the dependencies  
+3. Open the notebook in Jupyter  
+4. Run the analysis from top to bottom  
 
 ```bash
 pip install -r requirements.txt
@@ -124,7 +141,9 @@ jupyter notebook
 ```
 
 ## Final Conclusion
+
 This project highlights how exploratory data analysis can be used to study a sensitive topic with care. The main value of the analysis is not in making causal claims, but in organizing messy data, identifying patterns in severity and reporting, and communicating limitations responsibly.
 
 ## Author
+
 Jose Peralta
